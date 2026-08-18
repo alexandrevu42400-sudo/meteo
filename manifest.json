@@ -1,0 +1,11 @@
+{
+  "name": "Plateau Météo",
+  "short_name": "Plateau Météo",
+  "description": "Météo et suivi des orages pour le plateau de Haute-Loire",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#12140F",
+  "theme_color": "#12140F",
+  "orientation": "portrait",
+  "icons": []
+}
